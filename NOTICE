@@ -1,0 +1,17 @@
+Unconditional Lean 4.34.1 Proof of OEIS A372457 R2.H2 (`no-big-claims/oeis-a372457`)
+Copyright 2026 Guillaume (GitHub: ijointables / org: no-big-claims)
+
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Third-party attributions
+------------------------
+1. Upstream statement (`OMAStatements/S_oeis_a372457.lean`) and reduction (`OMAReductions/R_oeis_a372457_R2.lean`):
+   Unmodified files from Left to Solve (https://github.com/lefttosolve2/open-math-agents), Apache License 2.0.
+   Original conjecture: OEIS A372457 (https://oeis.org/A372457), Robert Israel (May 2024).
+
+2. External Lean dependency (`OAI/`):
+   Fetched separately by `scripts/setup.sh` from https://github.com/openai/math at pinned commit
+   `25d68c071b4859f800ddbe07a3d51f37830104d2`.
+
+3. Shared spectral height engine (`TwoBand/`):
+   Linked from `no-big-claims/twoband`.

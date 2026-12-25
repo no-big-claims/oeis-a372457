@@ -1,0 +1,13 @@
+.lake/
+.oai-math/
+OAI
+TwoBand/Jets
+TwoBand/Archimedean
+TwoBand/Calibration
+TwoBand/Volume
+TwoBand/Height
+TwoBand/Core
+TwoBand/Quadratic
+*.olean
+*.ilean
+*.c
